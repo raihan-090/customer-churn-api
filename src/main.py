@@ -34,6 +34,12 @@ class CustomerData(BaseModel):
 def home():
     return{"message":"Customer Churn Prediction API"}
 
+@app.get("/health")
+def health():
+    return {
+        "status": "healthy"
+    }
+
 @app.post("/predict")
 def predict(data: CustomerData):
     input_df = pd.DataFrame([data.model_dump()])
