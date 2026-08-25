@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-from pydantic import BaseModel
+from pydantic import BaseModel,Field
 import joblib
 import pandas as pd
 from pathlib import Path
@@ -11,10 +11,10 @@ model = joblib.load(MODEL_PATH)
 
 class CustomerData(BaseModel):
     gender: str
-    SeniorCitizen: int
+    SeniorCitizen: int = Field(ge=0, le=1)
     Partner: str
     Dependents: str
-    tenure: int
+    tenure: int = Field(ge=0)
     PhoneService: str
     MultipleLines: str
     InternetService: str
@@ -27,8 +27,8 @@ class CustomerData(BaseModel):
     Contract: str
     PaperlessBilling: str
     PaymentMethod: str
-    MonthlyCharges: float
-    TotalCharges: float
+    MonthlyCharges: float = Field(ge=0)
+    TotalCharges: float = Field(ge=0)
 
 @app.get("/")
 def home():
