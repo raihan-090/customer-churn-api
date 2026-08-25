@@ -29,7 +29,7 @@ form.addEventListener("submit", async (event) => {
     result.innerHTML = "Predicting...";
 
     try {
-        const response = await fetch("https://customer-churn-api-i90e.onrender.com/predict", {
+        const response = await fetch("https://customer-churn-api-2-pcyq.onrender.com/predict", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
