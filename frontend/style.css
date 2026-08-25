@@ -1,0 +1,182 @@
+/* =========================
+   Global Styles
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f7fb;
+    color: #1f2937;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+
+/* =========================
+   Main Container
+========================= */
+
+.container {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+    background: white;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================
+   Header
+========================= */
+
+h1 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #111827;
+}
+
+.subtitle {
+    text-align: center;
+    color: #6b7280;
+    margin-bottom: 35px;
+    font-size: 16px;
+}
+
+
+/* =========================
+   Form Layout
+========================= */
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 24px;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: -10px;
+}
+
+
+/* =========================
+   Inputs & Selects
+========================= */
+
+input,
+select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    background: white;
+    font-size: 15px;
+    color: #111827;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+select:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+}
+
+
+/* =========================
+   Predict Button
+========================= */
+
+button {
+    grid-column: 1 / -1;
+
+    margin-top: 10px;
+    padding: 14px;
+
+    border: none;
+    border-radius: 9px;
+
+    background: #4f46e5;
+    color: white;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: background 0.2s, transform 0.1s;
+}
+
+button:hover {
+    background: #4338ca;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+
+/* =========================
+   Prediction Result
+========================= */
+
+#result {
+    margin-top: 30px;
+    padding: 20px;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    background: #f3f4f6;
+
+    min-height: 20px;
+}
+
+#result h2 {
+    margin-bottom: 8px;
+    font-size: 24px;
+}
+
+#result p {
+    font-size: 17px;
+    color: #4b5563;
+}
+
+
+/* =========================
+   Mobile Responsive Design
+========================= */
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 20px 12px;
+    }
+
+    .container {
+        padding: 25px 20px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    form {
+        grid-template-columns: 1fr;
+    }
+
+    button {
+        grid-column: 1;
+    }
+}
